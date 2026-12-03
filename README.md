@@ -60,7 +60,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [Project Management System](https://github.com/Deepika-cse-17/project-management-system) · [Live Backend](https://project-management-system-4862.onrender.com) | Full-stack app to create projects and manage tasks, with secure JWT + bcrypt authentication | React, Node.js, Express, MySQL, Sequelize, Render |
-| [Inventory Management Alert](https://github.com/Deepika-cse-17/Inventory_Frontend) · [Live Backend](https://inventory-backend-7bni.onrender.com) | Inventory records and API operations, containerized and hosted | Docker, Render, GitHub |
+| [Inventory Management Alert](https://github.com/Deepika-cse-17/Inventory_backend) · [Live Backend](https://inventory-backend-7bni.onrender.com) | Inventory records and API operations, containerized and hosted | Docker, Render, GitHub |
 | [Diabetes Management System](https://github.com/Deepika-cse-17/diabetes-management) | Application for diabetes management and health tracking | Full-stack |
 | [QCNN Noise-Aware Feature Selection](https://github.com/Deepika-cse-17/REPO_NAME) | Research on QCNN reliability under bit-flip, depolarizing and phase-flip noise | Python, Qiskit, IBM Quantum Composer |
 
